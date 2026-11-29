@@ -302,6 +302,15 @@
                 <count>1</count>
             </li>
         </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>FCP_Apparel_T51_Hotrod_Flames_Power_Armor</li>
+                <li>FCP_Apparel_T51_Shark_Paint_Power_Armor</li>
+                <li>FCP_Apparel_T51_Hotrod_Pink_Power_Armor</li>
+                <li>FCP_Apparel_T51_Abraxo_Power_Armor</li>
+                <li>FCP_Apparel_T51_Sugar_Bombs_Power_Armor</li>
+            </thingDefs>
+        </fixedIngredientFilter>
         <products>
             <FCP_Apparel_Power_Armor_T51Armor>1</FCP_Apparel_Power_Armor_T51Armor>
         </products>
@@ -336,6 +345,13 @@
                 <count>1</count>
             </li>
         </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>FCP_Apparel_T60_Hotrod_Flames_Power_Armor</li>
+                <li>FCP_Apparel_T60_Shark_Paint_Power_Armor</li>
+                <li>FCP_Apparel_T60_Hotrod_Pink_Power_Armor</li>
+            </thingDefs>
+        </fixedIngredientFilter>
         <products>
             <FCP_Apparel_Power_Armor_T60Armor>1</FCP_Apparel_Power_Armor_T60Armor>
         </products>
