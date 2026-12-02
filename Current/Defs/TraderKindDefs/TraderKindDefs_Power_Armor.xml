@@ -29,6 +29,16 @@
                 <countRange>0~2</countRange>
             </li>
 
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>FCP_Apparel_Power_Armor_T45Armor_Rusty</thingDef>
+                <countRange>0~2</countRange>
+            </li>
+
+            <li Class="StockGenerator_SingleDef">
+                <thingDef>FCP_Apparel_Power_Armor_T45_Helmet_Rusty</thingDef>
+                <countRange>0~2</countRange>
+            </li>
+
             <!--__ T-51 Power Armor __-->
 
             <li Class="StockGenerator_SingleDef">
