@@ -321,6 +321,123 @@
         </comps>
     </ThingDef>
 
+	<!--_____ T-45 Paintjob Helmets _____-->
+
+	<!--___ T-45 Helmet Paintjob Base ___-->
+
+	<ThingDef ParentName="FCP_ApparelUpgradeableBase" Name="FCP_Apparel_T45_Helmet_Paintjob_Base" Abstract="True">
+		<generateCommonality>0</generateCommonality>
+		<techLevel>Industrial</techLevel>
+		<smeltable>false</smeltable>
+		<graphicData>
+			<drawSize>1.25</drawSize>
+		</graphicData>
+		<statBases>
+			<WorkToMake>1200</WorkToMake>
+			<MaxHitPoints>80</MaxHitPoints>
+			<Mass>0.8</Mass>
+			<MarketValue>1000</MarketValue>
+			<ArmorRating_Sharp>1.10</ArmorRating_Sharp>
+			<ArmorRating_Blunt>1.00</ArmorRating_Blunt>
+			<ArmorRating_Heat>0.80</ArmorRating_Heat>
+			<Insulation_Heat>2</Insulation_Heat>
+			<EquipDelay>3</EquipDelay>
+		</statBases>
+		<equippedStatOffsets>
+			<ToxicEnvironmentResistance>0.8</ToxicEnvironmentResistance>
+			<MoveSpeed>-0.5</MoveSpeed>
+			<AimingDelayFactor>-0.01</AimingDelayFactor>
+		</equippedStatOffsets>
+		<apparel>
+			<bodyPartGroups Inherit="False">
+				<li>UpperHead</li>
+				<li>FullHead</li>
+			</bodyPartGroups>
+			<layers Inherit="False">
+				<li>Overhead</li>
+			</layers>
+			<useDeflectMetalEffect>true</useDeflectMetalEffect>
+			<developmentalStageFilter>Adult</developmentalStageFilter>
+		</apparel>
+		<comps>
+			<li Class="FCP.Core.CompProperties_LabelColored">
+				<rarity>Rare</rarity>
+			</li>
+			<li Class="FCP.Core.PowerArmor.CompProperties_ApparelRequirement">
+				<requiredApparels>
+					<li>FCP_Apparel_Power_Armor_Frame</li>
+				</requiredApparels>
+			</li>
+			<li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+				<repairResourcesPerHP>
+					<Steel>2.5</Steel>
+					<ComponentIndustrial>0.05</ComponentIndustrial>
+				</repairResourcesPerHP>
+				<repairTimeCostPerHP>60</repairTimeCostPerHP>
+			</li>
+		</comps>
+	</ThingDef>
+
+	<!--___ T-45 Helmet Paintjob Variants ___-->
+
+	<!-- T-45 Hotrodder Flame Job Helmet -->
+
+	<ThingDef ParentName="FCP_Apparel_T45_Helmet_Paintjob_Base">
+		<defName>FCP_Apparel_T45_Hotrod_Flames_Power_Armor_Helmet</defName>
+		<label>Hotrodder Flame Job T-45 Power Armor Helmet</label>
+		<description>A T-45 helmet with flames painted back from the visor.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Power_Armor_Headgear/T45_Hotrod_Flames_Helmet/FCP_T45_Hotrod_Flames_Power_Armor_Helmet_south</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<equippedStatOffsets>
+			<ShootingAccuracyPawn>0.02</ShootingAccuracyPawn>
+			<SocialImpact>0.06</SocialImpact>
+		</equippedStatOffsets>
+		<apparel>
+			<wornGraphicPath>Things/Apparel/Power_Armor_Headgear/T45_Hotrod_Flames_Helmet/FCP_T45_Hotrod_Flames_Power_Armor_Helmet</wornGraphicPath>
+		</apparel>
+	</ThingDef>
+
+	<!-- T-45 Hotrodder Shark Paint Helmet -->
+
+	<ThingDef ParentName="FCP_Apparel_T45_Helmet_Paintjob_Base">
+		<defName>FCP_Apparel_T45_Shark_Paint_Power_Armor_Helmet</defName>
+		<label>Hotrodder Shark Paint T-45 Power Armor Helmet</label>
+		<description>A T-45 helmet with a row of shark teeth painted under the visor.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Power_Armor_Headgear/T45_Shark_Paint_Helmet/FCP_T45_Shark_Paint_Power_Armor_Helmet_south</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<equippedStatOffsets>
+			<MeleeDodgeChance>0.01</MeleeDodgeChance>
+			<ShootingAccuracyPawn>0.01</ShootingAccuracyPawn>
+			<SocialImpact>0.04</SocialImpact>
+		</equippedStatOffsets>
+		<apparel>
+			<wornGraphicPath>Things/Apparel/Power_Armor_Headgear/T45_Shark_Paint_Helmet/FCP_T45_Shark_Paint_Power_Armor_Helmet</wornGraphicPath>
+		</apparel>
+	</ThingDef>
+
+	<!-- T-45 Hotrodder Hotpink Helmet -->
+
+	<ThingDef ParentName="FCP_Apparel_T45_Helmet_Paintjob_Base">
+		<defName>FCP_Apparel_T45_Hotrod_Pink_Power_Armor_Helmet</defName>
+		<label>Hotrodder Hotpink T-45 Power Armor Helmet</label>
+		<description>A T-45 helmet done up in hot pink to match the suit.</description>
+		<graphicData>
+			<texPath>Things/Apparel/Power_Armor_Headgear/T45_Hotrod_Pink_Helmet/FCP_T45_Hotrod_Pink_Power_Armor_Helmet_south</texPath>
+			<graphicClass>Graphic_Single</graphicClass>
+		</graphicData>
+		<equippedStatOffsets>
+			<NegotiationAbility>0.03</NegotiationAbility>
+			<SocialImpact>0.08</SocialImpact>
+		</equippedStatOffsets>
+		<apparel>
+			<wornGraphicPath>Things/Apparel/Power_Armor_Headgear/T45_Hotrod_Pink_Helmet/FCP_T45_Hotrod_Pink_Power_Armor_Helmet</wornGraphicPath>
+		</apparel>
+	</ThingDef>
+
 	<!--_____ T-51 Paintjob Helmets _____-->
 
 	<!--___ T-51 Helmet Paintjob Base ___-->

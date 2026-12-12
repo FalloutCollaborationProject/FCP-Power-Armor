@@ -1,0 +1,138 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+    <!--__________ Paintjob Magazines __________-->
+
+    <!--_____ Base _____-->
+
+    <ThingDef Name="FCP_Paintjob_Magazine_Base" Abstract="True">
+        <thingClass>ThingWithComps</thingClass>
+        <category>Item</category>
+        <drawerType>MapMeshOnly</drawerType>
+        <tickerType>Never</tickerType>
+        <altitudeLayer>Item</altitudeLayer>
+        <passability>PassThroughOnly</passability>
+        <selectable>true</selectable>
+        <pathCost>15</pathCost>
+        <rotatable>false</rotatable>
+        <useHitPoints>true</useHitPoints>
+        <techLevel>Industrial</techLevel>
+        <statBases>
+            <MaxHitPoints>40</MaxHitPoints>
+            <Mass>0.05</Mass>
+            <Flammability>1.0</Flammability>
+            <DeteriorationRate>3</DeteriorationRate>
+            <Beauty>-1</Beauty>
+            <MarketValue>250</MarketValue>
+        </statBases>
+        <thingCategories>
+            <li>ItemsMisc</li>
+        </thingCategories>
+        <alwaysHaulable>true</alwaysHaulable>
+        <stackLimit>10</stackLimit>
+        <drawGUIOverlay>true</drawGUIOverlay>
+        <tradeability>All</tradeability>
+        <graphicData>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <tradeTags>
+            <li>ExoticMisc</li>
+        </tradeTags>
+        <thingSetMakerTags>
+            <li>RewardStandardMidFreq</li>
+        </thingSetMakerTags>
+        <comps>
+            <li Class="CompProperties_Forbiddable" />
+            <li Class="CompProperties_Usable">
+                <useJob>UseItem</useJob>
+                <useLabel>Read {0_label}</useLabel>
+                <useDuration>600</useDuration>
+                <showUseGizmo>true</showUseGizmo>
+            </li>
+            <li Class="CompProperties_UseEffectDestroySelf" />
+        </comps>
+    </ThingDef>
+
+    <!--_____ Hot Rodder _____-->
+
+    <!-- Hot Rodder: Flames -->
+
+    <ThingDef ParentName="FCP_Paintjob_Magazine_Base">
+        <defName>FCP_Magazine_Hotrodder_Flames</defName>
+        <label>Hot Rodder: Flames</label>
+        <description>A pre-war car magazine with a step by step guide to laying down a flame job. The same masking tricks work on power armor plates. Reading it teaches the Hotrodder Flame Job paint scheme.</description>
+        <graphicData>
+            <texPath>Things/Items/Magazines/FCP_Hotrodder_Flames_Magazine</texPath>
+        </graphicData>
+        <comps>
+            <li Class="FCP.Core.CompProperties_UseEffect_LearnResearch">
+                <project>FCP_Research_Hotrodder_FlameJob</project>
+            </li>
+        </comps>
+    </ThingDef>
+
+    <!-- Hot Rodder: Shark -->
+
+    <ThingDef ParentName="FCP_Paintjob_Magazine_Base">
+        <defName>FCP_Magazine_Hotrodder_Shark</defName>
+        <label>Hot Rodder: Shark</label>
+        <description>This issue of Hot Rodder covers the shark mouth nose art fighter pilots painted on their planes, with templates for the teeth. Reading it teaches the Hotrodder Shark Paint scheme.</description>
+        <graphicData>
+            <texPath>Things/Items/Magazines/FCP_Hotrodder_Shark_Magazine</texPath>
+        </graphicData>
+        <comps>
+            <li Class="FCP.Core.CompProperties_UseEffect_LearnResearch">
+                <project>FCP_Research_Hotrodder_SharkPaint</project>
+            </li>
+        </comps>
+    </ThingDef>
+
+    <!-- Hot Rodder: Hot Pink -->
+
+    <ThingDef ParentName="FCP_Paintjob_Magazine_Base">
+        <defName>FCP_Magazine_Hotrodder_Hotpink</defName>
+        <label>Hot Rodder: Hot Pink</label>
+        <description>A whole issue devoted to one very loud shade of pink, from mixing the paint to getting an even coat. Reading it teaches the Hotrodder Hotpink paint scheme.</description>
+        <graphicData>
+            <texPath>Things/Items/Magazines/FCP_Hotrodder_Pink_Magazine</texPath>
+        </graphicData>
+        <comps>
+            <li Class="FCP.Core.CompProperties_UseEffect_LearnResearch">
+                <project>FCP_Research_Hotrodder_Hotpink</project>
+            </li>
+        </comps>
+    </ThingDef>
+
+    <!-- Hot Rodder: Abraxo -->
+
+    <ThingDef ParentName="FCP_Paintjob_Magazine_Base">
+        <defName>FCP_Magazine_Hotrodder_Abraxo</defName>
+        <label>Hot Rodder: Abraxo</label>
+        <description>A sponsored issue printed with Abraxo Cleaner, showing off a paint scheme in the company colors. Reading it teaches the Power Paints Abraxo paint scheme.</description>
+        <graphicData>
+            <texPath>Things/Items/Magazines/FCP_Hotrodder_Abraxo_Magazine</texPath>
+        </graphicData>
+        <comps>
+            <li Class="FCP.Core.CompProperties_UseEffect_LearnResearch">
+                <project>FCP_Research_Power_Paints_Abraxo</project>
+            </li>
+        </comps>
+    </ThingDef>
+
+    <!-- Hot Rodder: Sugar Bombs -->
+
+    <ThingDef ParentName="FCP_Paintjob_Magazine_Base">
+        <defName>FCP_Magazine_Hotrodder_Sugar_Bombs</defName>
+        <label>Hot Rodder: Sugar Bombs</label>
+        <description>A Sugar Bombs promotional issue, with a mail-in contest that nobody will ever win and a paint guide in the cereal's colors. Reading it teaches the Power Paints Sugar Bombs paint scheme.</description>
+        <graphicData>
+            <texPath>Things/Items/Magazines/FCP_Hotrodder_Sugar_Bombs_Magazine</texPath>
+        </graphicData>
+        <comps>
+            <li Class="FCP.Core.CompProperties_UseEffect_LearnResearch">
+                <project>FCP_Research_Power_Paints_SugarBombs</project>
+            </li>
+        </comps>
+    </ThingDef>
+
+</Defs>

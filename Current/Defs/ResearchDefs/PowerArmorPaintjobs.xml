@@ -2,33 +2,20 @@
 <Defs>
 
     <!--__________ Power Armor Paintjob Research __________-->
-    
+
     <!-- Hotrodder Flame Job -->
 
     <ResearchProjectDef>
         <defName>FCP_Research_Hotrodder_FlameJob</defName>
         <label>Hotrodder Flame Job</label>
-        <description>A dazzling flame paint scheme for power armor that turns heads and strikes fear into the hearts of enemies. This iconic hot rod design brings wasteland style to the battlefield.</description>
+        <description>A dazzling flame paint scheme for power armor that turns heads and strikes fear into the hearts of enemies. This iconic hot rod design brings wasteland style to the battlefield.\n\nLearned by reading Hot Rodder: Flames.</description>
         <baseCost>500</baseCost>
         <techLevel>Industrial</techLevel>
-        <techprintCount>1</techprintCount>
-        <techprintCommonality>1</techprintCommonality>
-        <heldByFactionCategoryTags>
-            <li>Outlander</li>
-        </heldByFactionCategoryTags>
         <tab>FCP_Pre_War_Research</tab>
         <researchViewX>0</researchViewX>
         <researchViewY>0</researchViewY>
         <modExtensions>
-            <li Class="FCP.Core.TechprintExtension">
-                <baseLabel>FCP_Techprint_Label</baseLabel>
-                <baseDescription>FCP_Techprint_Desc</baseDescription>
-                <texPath>Things/Items/Magazines/FCP_Hotrodder_Flames_Magazine</texPath>
-                <requiredBenches>
-                    <li>FCP_Production_Old_Table_Terminal</li>
-                    <li>FCP_Production_Clean_Table_Terminal</li>
-                </requiredBenches>
-            </li>
+            <li Class="FCP.Core.ItemOnlyResearchExtension" />
         </modExtensions>
     </ResearchProjectDef>
 
@@ -37,27 +24,14 @@
     <ResearchProjectDef>
         <defName>FCP_Research_Hotrodder_SharkPaint</defName>
         <label>Hotrodder Shark Paint</label>
-        <description>Menacing shark teeth painted on power armor in the style of pre-war fighter planes. Show your enemies you mean business with this aggressive paint scheme.</description>
+        <description>Menacing shark teeth painted on power armor in the style of pre-war fighter planes. Show your enemies you mean business with this aggressive paint scheme.\n\nLearned by reading Hot Rodder: Shark.</description>
         <baseCost>500</baseCost>
         <techLevel>Industrial</techLevel>
-        <techprintCount>1</techprintCount>
-        <techprintCommonality>1</techprintCommonality>
-        <heldByFactionCategoryTags>
-            <li>Outlander</li>
-        </heldByFactionCategoryTags>
         <tab>FCP_Pre_War_Research</tab>
         <researchViewX>1</researchViewX>
         <researchViewY>0</researchViewY>
         <modExtensions>
-            <li Class="FCP.Core.TechprintExtension">
-                <baseLabel>FCP_Techprint_Label</baseLabel>
-                <baseDescription>FCP_Techprint_Desc</baseDescription>
-                <texPath>Things/Items/Magazines/FCP_Hotrodder_Shark_Magazine</texPath>
-                <requiredBenches>
-                    <li>FCP_Production_Old_Table_Terminal</li>
-                    <li>FCP_Production_Clean_Table_Terminal</li>
-                </requiredBenches>
-            </li>
+            <li Class="FCP.Core.ItemOnlyResearchExtension" />
         </modExtensions>
     </ResearchProjectDef>
 
@@ -66,27 +40,14 @@
     <ResearchProjectDef>
         <defName>FCP_Research_Hotrodder_Hotpink</defName>
         <label>Hotrodder Hotpink</label>
-        <description>Bold, vibrant hot pink paint for power armor. This eye-catching color scheme makes a statement and ensures you'll never be overlooked on the battlefield.</description>
+        <description>Bold, vibrant hot pink paint for power armor. This eye-catching color scheme makes a statement and ensures you'll never be overlooked on the battlefield.\n\nLearned by reading Hot Rodder: Hot Pink.</description>
         <baseCost>500</baseCost>
         <techLevel>Industrial</techLevel>
-        <techprintCount>1</techprintCount>
-        <techprintCommonality>1</techprintCommonality>
-        <heldByFactionCategoryTags>
-            <li>Outlander</li>
-        </heldByFactionCategoryTags>
         <tab>FCP_Pre_War_Research</tab>
         <researchViewX>2</researchViewX>
         <researchViewY>0</researchViewY>
         <modExtensions>
-            <li Class="FCP.Core.TechprintExtension">
-                <baseLabel>FCP_Techprint_Label</baseLabel>
-                <baseDescription>FCP_Techprint_Desc</baseDescription>
-                <texPath>Things/Items/Magazines/FCP_Hotrodder_Pink_Magazine</texPath>
-                <requiredBenches>
-                    <li>FCP_Production_Old_Table_Terminal</li>
-                    <li>FCP_Production_Clean_Table_Terminal</li>
-                </requiredBenches>
-            </li>
+            <li Class="FCP.Core.ItemOnlyResearchExtension" />
         </modExtensions>
     </ResearchProjectDef>
 
@@ -95,27 +56,14 @@
     <ResearchProjectDef>
         <defName>FCP_Research_Power_Paints_Abraxo</defName>
         <label>Power Paints Abraxo</label>
-        <description>A paint scheme inspired by the iconic Abraxo Cleaner branding. Clean, crisp, and unmistakable - this corporate paint job brings pre-war advertising aesthetics to your power armor.</description>
+        <description>A paint scheme inspired by the iconic Abraxo Cleaner branding. Clean, crisp, and unmistakable - this corporate paint job brings pre-war advertising aesthetics to your power armor.\n\nLearned by reading Hot Rodder: Abraxo.</description>
         <baseCost>500</baseCost>
         <techLevel>Industrial</techLevel>
-        <techprintCount>1</techprintCount>
-        <techprintCommonality>1</techprintCommonality>
-        <heldByFactionCategoryTags>
-            <li>Outlander</li>
-        </heldByFactionCategoryTags>
         <tab>FCP_Pre_War_Research</tab>
         <researchViewX>3</researchViewX>
         <researchViewY>0</researchViewY>
         <modExtensions>
-            <li Class="FCP.Core.TechprintExtension">
-                <baseLabel>FCP_Techprint_Label</baseLabel>
-                <baseDescription>FCP_Techprint_Desc</baseDescription>
-                <texPath>Things/Items/Magazines/FCP_Hotrodder_Abraxo_Magazine</texPath>
-                <requiredBenches>
-                    <li>FCP_Production_Old_Table_Terminal</li>
-                    <li>FCP_Production_Clean_Table_Terminal</li>
-                </requiredBenches>
-            </li>
+            <li Class="FCP.Core.ItemOnlyResearchExtension" />
         </modExtensions>
     </ResearchProjectDef>
 
@@ -124,27 +72,14 @@
     <ResearchProjectDef>
         <defName>FCP_Research_Power_Paints_SugarBombs</defName>
         <label>Power Paints Sugar Bombs</label>
-        <description>Colorful Sugar Bombs cereal branding applied to power armor. Sweet and explosive, this playful paint scheme combines nostalgia with intimidation.</description>
+        <description>Colorful Sugar Bombs cereal branding applied to power armor. Sweet and explosive, this playful paint scheme combines nostalgia with intimidation.\n\nLearned by reading Hot Rodder: Sugar Bombs.</description>
         <baseCost>500</baseCost>
         <techLevel>Industrial</techLevel>
-        <techprintCount>1</techprintCount>
-        <techprintCommonality>1</techprintCommonality>
-        <heldByFactionCategoryTags>
-            <li>Outlander</li>
-        </heldByFactionCategoryTags>
         <tab>FCP_Pre_War_Research</tab>
         <researchViewX>4</researchViewX>
         <researchViewY>0</researchViewY>
         <modExtensions>
-            <li Class="FCP.Core.TechprintExtension">
-                <baseLabel>FCP_Techprint_Label</baseLabel>
-                <baseDescription>FCP_Techprint_Desc</baseDescription>
-                <texPath>Things/Items/Magazines/FCP_Hotrodder_Sugar_Bombs_Magazine</texPath>
-                <requiredBenches>
-                    <li>FCP_Production_Old_Table_Terminal</li>
-                    <li>FCP_Production_Clean_Table_Terminal</li>
-                </requiredBenches>
-            </li>
+            <li Class="FCP.Core.ItemOnlyResearchExtension" />
         </modExtensions>
     </ResearchProjectDef>
 

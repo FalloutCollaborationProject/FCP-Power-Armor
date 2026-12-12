@@ -1,6 +1,99 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
 
+    <!-- T-45 Hotrodder Flame Job Power Armor -->
+
+    <RecipeDef>
+        <defName>FCP_Paint_Apparel_T45_Hotrod_Flames_Power_Armor</defName>
+        <label>paint T-45 power armor (Hotrodder Flame Job)</label>
+        <description>Paint hot rod flames onto a T-45 power armor.</description>
+        <jobString>Painting T-45 power armor.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <workAmount>2500</workAmount>
+        <workSkill>Crafting</workSkill>
+        <skillRequirements>
+            <Crafting>8</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_Power_Armor_T45Armor</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <products>
+            <FCP_Apparel_T45_Hotrod_Flames_Power_Armor>1</FCP_Apparel_T45_Hotrod_Flames_Power_Armor>
+        </products>
+        <researchPrerequisite>FCP_Research_Hotrodder_FlameJob</researchPrerequisite>
+    </RecipeDef>
+
+    <!-- T-45 Hotrodder Shark Paint Power Armor -->
+
+    <RecipeDef>
+        <defName>FCP_Paint_Apparel_T45_Shark_Paint_Power_Armor</defName>
+        <label>paint T-45 power armor (Hotrodder Shark Paint)</label>
+        <description>Paint a shark mouth onto a T-45 power armor.</description>
+        <jobString>Painting T-45 power armor.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <workAmount>2500</workAmount>
+        <workSkill>Crafting</workSkill>
+        <skillRequirements>
+            <Crafting>8</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_Power_Armor_T45Armor</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <products>
+            <FCP_Apparel_T45_Shark_Paint_Power_Armor>1</FCP_Apparel_T45_Shark_Paint_Power_Armor>
+        </products>
+        <researchPrerequisite>FCP_Research_Hotrodder_SharkPaint</researchPrerequisite>
+    </RecipeDef>
+
+    <!-- T-45 Hotrodder Hotpink Power Armor -->
+
+    <RecipeDef>
+        <defName>FCP_Paint_Apparel_T45_Hotrod_Pink_Power_Armor</defName>
+        <label>paint T-45 power armor (Hotrodder Hotpink)</label>
+        <description>Repaint a T-45 power armor in hot pink.</description>
+        <jobString>Painting T-45 power armor.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <workAmount>2500</workAmount>
+        <workSkill>Crafting</workSkill>
+        <skillRequirements>
+            <Crafting>8</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_Power_Armor_T45Armor</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <products>
+            <FCP_Apparel_T45_Hotrod_Pink_Power_Armor>1</FCP_Apparel_T45_Hotrod_Pink_Power_Armor>
+        </products>
+        <researchPrerequisite>FCP_Research_Hotrodder_Hotpink</researchPrerequisite>
+    </RecipeDef>
+
     <!-- T-51 Hotrodder Flame Job Power Armor -->
 
     <RecipeDef>
@@ -327,6 +420,43 @@
         </fixedIngredientFilter>
         <products>
             <FCP_Apparel_Power_Armor_T60Armor>1</FCP_Apparel_Power_Armor_T60Armor>
+        </products>
+    </RecipeDef>
+
+    <RecipeDef>
+        <defName>FCP_Paint_Apparel_Power_Armor_T45Armor_Restore_Original</defName>
+        <label>Strip paint for T-45 power armor</label>
+        <description>Strip paint and restore a T-45 power armor to its original finish.</description>
+        <jobString>Restoring T-45 power armor.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <workAmount>2500</workAmount>
+        <workSkill>Crafting</workSkill>
+        <skillRequirements>
+            <Crafting>8</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_T45_Hotrod_Flames_Power_Armor</li>
+                        <li>FCP_Apparel_T45_Shark_Paint_Power_Armor</li>
+                        <li>FCP_Apparel_T45_Hotrod_Pink_Power_Armor</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>FCP_Apparel_T45_Hotrod_Flames_Power_Armor</li>
+                <li>FCP_Apparel_T45_Shark_Paint_Power_Armor</li>
+                <li>FCP_Apparel_T45_Hotrod_Pink_Power_Armor</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <FCP_Apparel_Power_Armor_T45Armor>1</FCP_Apparel_Power_Armor_T45Armor>
         </products>
     </RecipeDef>
 
