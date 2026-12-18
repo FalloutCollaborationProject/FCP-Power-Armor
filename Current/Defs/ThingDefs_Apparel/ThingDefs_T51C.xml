@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <ThingDef ParentName="FCP_Apparel_Power_Armor_Base" Name="FCP_Apparel_Power_Armor_T51CArmor_Base" Abstract="true">
+        <description>The Air Force adapted the T-51 for pilots and paratroopers. Lighter plating trades some ballistic protection for mobility, while reinforced padding cushions hard landings and high-G maneuvers. The suit seals against vacuum when paired with its flight helmet.</description>
+        <graphicData>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <statBases>
+            <MarketValue>3500</MarketValue>
+            <ArmorRating_Sharp>2.7</ArmorRating_Sharp>
+            <ArmorRating_Blunt>2.8</ArmorRating_Blunt>
+            <ArmorRating_Heat>2.3</ArmorRating_Heat>
+            <Mass>5</Mass>
+            <Insulation_Cold>10</Insulation_Cold>
+            <Insulation_Heat>6</Insulation_Heat>
+        </statBases>
+        <equippedStatOffsets>
+            <MoveSpeed>0.15</MoveSpeed>
+            <AimingDelayFactor>-0.03</AimingDelayFactor>
+            <ToxicEnvironmentResistance>0.8</ToxicEnvironmentResistance>
+            <SocialImpact>-0.03</SocialImpact>
+            <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.32</VacuumResistance>
+        </equippedStatOffsets>
+        <comps>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Plasteel>2</Plasteel>
+                    <ComponentIndustrial>0.1</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
+            </li>
+        </comps>
+    </ThingDef>
+    <ThingDef ParentName="FCP_Apparel_Power_Armor_T51CArmor_Base">
+        <defName>FCP_Apparel_Power_Armor_T51CArmor</defName>
+        <label>T-51C Air Force Power Armor</label>
+        <graphicData>
+            <texPath>Things/Apparel/Power_Armors/T51C/FCP_T51C_Power_Armor</texPath>
+        </graphicData>
+        <apparel>
+            <wornGraphicPath>Things/Apparel/Power_Armors/T51C/FCP_T51C_Power_Armor</wornGraphicPath>
+        </apparel>
+    </ThingDef>
+    <ThingDef ParentName="FCP_Apparel_Power_Armor_T51CArmor_Base">
+        <defName>FCP_Apparel_Power_Armor_T51CArmor_Metallic</defName>
+        <label>T-51C Air Force Power Armor (Metallic)</label>
+        <graphicData>
+            <texPath>Things/Apparel/Power_Armors/T51C/FCP_T51C_Power_Armor_Metallic</texPath>
+        </graphicData>
+        <apparel>
+            <wornGraphicPath>Things/Apparel/Power_Armors/T51C/FCP_T51C_Power_Armor_Metallic</wornGraphicPath>
+        </apparel>
+    </ThingDef>
+    <ThingDef ParentName="FCP_Apparel_Power_Armor_T51CArmor_Base">
+        <defName>FCP_Apparel_Power_Armor_T51CArmor_VaultTec</defName>
+        <label>T-51C Air Force Power Armor (Vault-Tec)</label>
+        <graphicData>
+            <texPath>Things/Apparel/Power_Armors/T51C/FCP_T51C_Power_Armor_VaultTec</texPath>
+        </graphicData>
+        <apparel>
+            <wornGraphicPath>Things/Apparel/Power_Armors/T51C/FCP_T51C_Power_Armor_VaultTec</wornGraphicPath>
+        </apparel>
+    </ThingDef>
+    <ThingDef ParentName="FCP_Apparel_Power_Armor_Helmet_Base" Name="FCP_Apparel_Power_Armor_T51C_Helmet_Base" Abstract="true">
+        <description>A sealed flight helmet with a targeting display that links to military aircraft. Paired with the T-51C suit, it protects the wearer in vacuum.</description>
+        <techLevel>Industrial</techLevel>
+        <graphicData>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <smeltable>false</smeltable>
+        <statBases>
+            <MaxHitPoints>80</MaxHitPoints>
+            <Mass>0.8</Mass>
+            <MarketValue>1050</MarketValue>
+            <ArmorRating_Sharp>2.7</ArmorRating_Sharp>
+            <ArmorRating_Blunt>2.8</ArmorRating_Blunt>
+            <ArmorRating_Heat>2.3</ArmorRating_Heat>
+            <Insulation_Heat>2</Insulation_Heat>
+            <EquipDelay>2.5</EquipDelay>
+            <Insulation_Cold>0</Insulation_Cold>
+        </statBases>
+        <equippedStatOffsets>
+            <ToxicEnvironmentResistance>0.9</ToxicEnvironmentResistance>
+            <MoveSpeed>-0.15</MoveSpeed>
+            <AimingDelayFactor>-0.05</AimingDelayFactor>
+            <SocialImpact>-0.03</SocialImpact>
+            <VacuumResistance MayRequire="Ludeon.RimWorld.Odyssey">0.69</VacuumResistance>
+        </equippedStatOffsets>
+        <apparel>
+            <bodyPartGroups>
+                <li>UpperHead</li>
+                <li>FullHead</li>
+            </bodyPartGroups>
+            <layers>
+                <li>Overhead</li>
+            </layers>
+            <useDeflectMetalEffect>true</useDeflectMetalEffect>
+            <developmentalStageFilter>Adult</developmentalStageFilter>
+        </apparel>
+        <comps>
+            <li Class="FCP.Core.CompProperties_LabelColored">
+                <rarity>Rare</rarity>
+            </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_ApparelRequirement">
+                <requiredApparels>
+                    <li>FCP_Apparel_Power_Armor_Frame</li>
+                </requiredApparels>
+            </li>
+            <li Class="FCP.Core.PowerArmor.CompProperties_RepairableAtStation">
+                <repairResourcesPerHP>
+                    <Plasteel>1</Plasteel>
+                    <ComponentIndustrial>0.05</ComponentIndustrial>
+                </repairResourcesPerHP>
+                <repairTimeCostPerHP>60</repairTimeCostPerHP>
+            </li>
+        </comps>
+    </ThingDef>
+    <ThingDef ParentName="FCP_Apparel_Power_Armor_T51C_Helmet_Base">
+        <defName>FCP_Apparel_Power_Armor_T51C_Helmet</defName>
+        <label>T-51C Air Force Power Armor Helmet</label>
+        <graphicData>
+            <texPath>Things/Apparel/Power_Armor_Headgear/T51C_Helmet/FCP_T51C_Power_Armor_Helmet</texPath>
+        </graphicData>
+        <apparel>
+            <wornGraphicPath>Things/Apparel/Power_Armor_Headgear/T51C_Helmet/FCP_T51C_Power_Armor_Helmet</wornGraphicPath>
+        </apparel>
+    </ThingDef>
+    <ThingDef ParentName="FCP_Apparel_Power_Armor_T51C_Helmet_Base">
+        <defName>FCP_Apparel_Power_Armor_T51C_Helmet_Metallic</defName>
+        <label>T-51C Air Force Power Armor Helmet (Metallic)</label>
+        <graphicData>
+            <texPath>Things/Apparel/Power_Armor_Headgear/T51C_Helmet/FCP_T51C_Power_Armor_Helmet_Metallic</texPath>
+        </graphicData>
+        <apparel>
+            <wornGraphicPath>Things/Apparel/Power_Armor_Headgear/T51C_Helmet/FCP_T51C_Power_Armor_Helmet_Metallic</wornGraphicPath>
+        </apparel>
+    </ThingDef>
+    <ThingDef ParentName="FCP_Apparel_Power_Armor_T51C_Helmet_Base">
+        <defName>FCP_Apparel_Power_Armor_T51C_Helmet_VaultTec</defName>
+        <label>T-51C Air Force Power Armor Helmet (Vault-Tec)</label>
+        <graphicData>
+            <texPath>Things/Apparel/Power_Armor_Headgear/T51C_Helmet/FCP_T51C_Power_Armor_Helmet_VaultTec</texPath>
+        </graphicData>
+        <apparel>
+            <wornGraphicPath>Things/Apparel/Power_Armor_Headgear/T51C_Helmet/FCP_T51C_Power_Armor_Helmet_VaultTec</wornGraphicPath>
+        </apparel>
+    </ThingDef>
+</Defs>

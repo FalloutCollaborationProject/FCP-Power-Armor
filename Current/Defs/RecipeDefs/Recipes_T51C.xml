@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+    <RecipeDef>
+        <defName>FCP_Paint_Apparel_Power_Armor_T51CArmor_Metallic</defName>
+        <label>apply Metallic paint to T-51C Air Force Power Armor</label>
+        <description>Apply Metallic paint to T-51C Air Force Power Armor.</description>
+        <jobString>Painting T-51C Air Force Power Armor.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <workAmount>2500</workAmount>
+        <workSkill>Crafting</workSkill>
+        <skillRequirements>
+            <Crafting>8</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_Power_Armor_T51CArmor</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>FCP_Apparel_Power_Armor_T51CArmor</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <FCP_Apparel_Power_Armor_T51CArmor_Metallic>1</FCP_Apparel_Power_Armor_T51CArmor_Metallic>
+        </products>
+        <recipeUsers>
+            <li>FCP_Building_PowerArmorStation</li>
+        </recipeUsers>
+    </RecipeDef>
+    <RecipeDef>
+        <defName>FCP_Paint_Apparel_Power_Armor_T51CArmor_Metallic_Restore_Original</defName>
+        <label>strip Metallic paint from T-51C Air Force Power Armor</label>
+        <description>Strip Metallic paint from T-51C Air Force Power Armor.</description>
+        <jobString>Restoring T-51C Air Force Power Armor.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <workAmount>2500</workAmount>
+        <workSkill>Crafting</workSkill>
+        <skillRequirements>
+            <Crafting>8</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_Power_Armor_T51CArmor_Metallic</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>FCP_Apparel_Power_Armor_T51CArmor_Metallic</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <FCP_Apparel_Power_Armor_T51CArmor>1</FCP_Apparel_Power_Armor_T51CArmor>
+        </products>
+        <recipeUsers>
+            <li>FCP_Building_PowerArmorStation</li>
+        </recipeUsers>
+    </RecipeDef>
+    <RecipeDef>
+        <defName>FCP_Paint_Apparel_Power_Armor_T51CArmor_VaultTec</defName>
+        <label>apply Vault-Tec paint to T-51C Air Force Power Armor</label>
+        <description>Apply Vault-Tec paint to T-51C Air Force Power Armor.</description>
+        <jobString>Painting T-51C Air Force Power Armor.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <workAmount>2500</workAmount>
+        <workSkill>Crafting</workSkill>
+        <skillRequirements>
+            <Crafting>8</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_Power_Armor_T51CArmor</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>FCP_Apparel_Power_Armor_T51CArmor</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <FCP_Apparel_Power_Armor_T51CArmor_VaultTec>1</FCP_Apparel_Power_Armor_T51CArmor_VaultTec>
+        </products>
+        <recipeUsers>
+            <li>FCP_Building_PowerArmorStation</li>
+        </recipeUsers>
+    </RecipeDef>
+    <RecipeDef>
+        <defName>FCP_Paint_Apparel_Power_Armor_T51CArmor_VaultTec_Restore_Original</defName>
+        <label>strip Vault-Tec paint from T-51C Air Force Power Armor</label>
+        <description>Strip Vault-Tec paint from T-51C Air Force Power Armor.</description>
+        <jobString>Restoring T-51C Air Force Power Armor.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <workAmount>2500</workAmount>
+        <workSkill>Crafting</workSkill>
+        <skillRequirements>
+            <Crafting>8</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_Power_Armor_T51CArmor_VaultTec</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>FCP_Apparel_Power_Armor_T51CArmor_VaultTec</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <FCP_Apparel_Power_Armor_T51CArmor>1</FCP_Apparel_Power_Armor_T51CArmor>
+        </products>
+        <recipeUsers>
+            <li>FCP_Building_PowerArmorStation</li>
+        </recipeUsers>
+    </RecipeDef>
+    <RecipeDef>
+        <defName>FCP_Paint_Apparel_Power_Armor_T51C_Helmet_Metallic</defName>
+        <label>apply Metallic paint to T-51C Air Force Power Armor Helmet</label>
+        <description>Apply Metallic paint to T-51C Air Force Power Armor Helmet.</description>
+        <jobString>Painting T-51C Air Force Power Armor Helmet.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <workAmount>2500</workAmount>
+        <workSkill>Crafting</workSkill>
+        <skillRequirements>
+            <Crafting>8</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_Power_Armor_T51C_Helmet</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>FCP_Apparel_Power_Armor_T51C_Helmet</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <FCP_Apparel_Power_Armor_T51C_Helmet_Metallic>1</FCP_Apparel_Power_Armor_T51C_Helmet_Metallic>
+        </products>
+        <recipeUsers>
+            <li>FCP_Building_PowerArmorStation</li>
+        </recipeUsers>
+    </RecipeDef>
+    <RecipeDef>
+        <defName>FCP_Paint_Apparel_Power_Armor_T51C_Helmet_Metallic_Restore_Original</defName>
+        <label>strip Metallic paint from T-51C Air Force Power Armor Helmet</label>
+        <description>Strip Metallic paint from T-51C Air Force Power Armor Helmet.</description>
+        <jobString>Restoring T-51C Air Force Power Armor Helmet.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <workAmount>2500</workAmount>
+        <workSkill>Crafting</workSkill>
+        <skillRequirements>
+            <Crafting>8</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_Power_Armor_T51C_Helmet_Metallic</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>FCP_Apparel_Power_Armor_T51C_Helmet_Metallic</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <FCP_Apparel_Power_Armor_T51C_Helmet>1</FCP_Apparel_Power_Armor_T51C_Helmet>
+        </products>
+        <recipeUsers>
+            <li>FCP_Building_PowerArmorStation</li>
+        </recipeUsers>
+    </RecipeDef>
+    <RecipeDef>
+        <defName>FCP_Paint_Apparel_Power_Armor_T51C_Helmet_VaultTec</defName>
+        <label>apply Vault-Tec paint to T-51C Air Force Power Armor Helmet</label>
+        <description>Apply Vault-Tec paint to T-51C Air Force Power Armor Helmet.</description>
+        <jobString>Painting T-51C Air Force Power Armor Helmet.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <workAmount>2500</workAmount>
+        <workSkill>Crafting</workSkill>
+        <skillRequirements>
+            <Crafting>8</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_Power_Armor_T51C_Helmet</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>FCP_Apparel_Power_Armor_T51C_Helmet</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <FCP_Apparel_Power_Armor_T51C_Helmet_VaultTec>1</FCP_Apparel_Power_Armor_T51C_Helmet_VaultTec>
+        </products>
+        <recipeUsers>
+            <li>FCP_Building_PowerArmorStation</li>
+        </recipeUsers>
+    </RecipeDef>
+    <RecipeDef>
+        <defName>FCP_Paint_Apparel_Power_Armor_T51C_Helmet_VaultTec_Restore_Original</defName>
+        <label>strip Vault-Tec paint from T-51C Air Force Power Armor Helmet</label>
+        <description>Strip Vault-Tec paint from T-51C Air Force Power Armor Helmet.</description>
+        <jobString>Restoring T-51C Air Force Power Armor Helmet.</jobString>
+        <workSpeedStat>GeneralLaborSpeed</workSpeedStat>
+        <effectWorking>Smith</effectWorking>
+        <soundWorking>Recipe_Smith</soundWorking>
+        <workAmount>2500</workAmount>
+        <workSkill>Crafting</workSkill>
+        <skillRequirements>
+            <Crafting>8</Crafting>
+        </skillRequirements>
+        <ingredients>
+            <li>
+                <filter>
+                    <thingDefs>
+                        <li>FCP_Apparel_Power_Armor_T51C_Helmet_VaultTec</li>
+                    </thingDefs>
+                </filter>
+                <count>1</count>
+            </li>
+        </ingredients>
+        <fixedIngredientFilter>
+            <thingDefs>
+                <li>FCP_Apparel_Power_Armor_T51C_Helmet_VaultTec</li>
+            </thingDefs>
+        </fixedIngredientFilter>
+        <products>
+            <FCP_Apparel_Power_Armor_T51C_Helmet>1</FCP_Apparel_Power_Armor_T51C_Helmet>
+        </products>
+        <recipeUsers>
+            <li>FCP_Building_PowerArmorStation</li>
+        </recipeUsers>
+    </RecipeDef>
+</Defs>
