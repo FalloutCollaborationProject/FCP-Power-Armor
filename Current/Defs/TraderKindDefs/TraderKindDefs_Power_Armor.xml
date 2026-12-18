@@ -229,12 +229,12 @@
 
             <!-- X-01 Paintjobs -->
 
-            <li Class="StockGenerator_SingleDef">
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.NukaCola">
                 <thingDef>FCP_Apparel_X01_Nuka_Cola_Quantum_Power_Armor</thingDef>
                 <countRange>0~1</countRange>
             </li>
 
-            <li Class="StockGenerator_SingleDef">
+            <li Class="StockGenerator_SingleDef" MayRequire="Rick.FCP.NukaCola">
                 <thingDef>FCP_Apparel_X01_Nuka_Cola_Quantum_Power_Armor_Helmet</thingDef>
                 <countRange>0~1</countRange>
             </li>

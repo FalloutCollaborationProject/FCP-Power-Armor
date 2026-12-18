@@ -768,25 +768,4 @@
 		</comps>
 	</ThingDef>
 
-	<!--___ X-01 Helmet Paintjob Variants ___-->
-
-	<!-- X-01 Nuka-Cola Quantum Helmet -->
-
-	<ThingDef ParentName="FCP_Apparel_X01_Helmet_Paintjob_Base">
-		<defName>FCP_Apparel_X01_Nuka_Cola_Quantum_Power_Armor_Helmet</defName>
-		<label>Nuka-Cola Quantum X-01 Power Armor Helmet</label>
-		<description>An X-01 helmet in Nuka-Cola Quantum blue, with the bottle's glow painted around the visor.</description>
-		<graphicData>
-			<texPath>Things/Apparel/Power_Armor_Headgear/X01_Nuka_Cola_Quantum_Helmet/FCP_X01_Nuka_Cola_Quantum_Power_Armor_Helmet_south</texPath>
-			<graphicClass>Graphic_Single</graphicClass>
-		</graphicData>
-		<equippedStatOffsets>
-			<ShootingAccuracyPawn>0.03</ShootingAccuracyPawn>
-			<SocialImpact>0.10</SocialImpact>
-		</equippedStatOffsets>
-		<apparel>
-			<wornGraphicPath>Things/Apparel/Power_Armor_Headgear/X01_Nuka_Cola_Quantum_Helmet/FCP_X01_Nuka_Cola_Quantum_Power_Armor_Helmet</wornGraphicPath>
-		</apparel>
-	</ThingDef>
-
 </Defs>

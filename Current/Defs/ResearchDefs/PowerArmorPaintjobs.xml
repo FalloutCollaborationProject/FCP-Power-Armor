@@ -83,17 +83,4 @@
         </modExtensions>
     </ResearchProjectDef>
 
-    <!-- Power Paints Nuka-Cola Quantum -->
-
-    <ResearchProjectDef>
-        <defName>FCP_Research_Power_Paints_NukaQuantum</defName>
-        <label>Power Paints Nuka-Cola Quantum</label>
-        <description>The glowing blue and white of Nuka-Cola Quantum, worked out for the plates of an X-01 suit.</description>
-        <baseCost>800</baseCost>
-        <techLevel>Industrial</techLevel>
-        <tab>FCP_Pre_War_Research</tab>
-        <researchViewX>5</researchViewX>
-        <researchViewY>0</researchViewY>
-    </ResearchProjectDef>
-
 </Defs>

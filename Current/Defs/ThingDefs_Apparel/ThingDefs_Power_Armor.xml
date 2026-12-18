@@ -714,27 +714,4 @@
 		</comps>
 	</ThingDef>
 
-	<!--___ X-01 Paintjob Variants ___-->
-
-	<!-- X-01 Nuka-Cola Quantum Power Armor -->
-
-	<ThingDef ParentName="FCP_Apparel_X01_Paintjob_Base">
-		<defName>FCP_Apparel_X01_Nuka_Cola_Quantum_Power_Armor</defName>
-		<label>X-01 Nuka-Cola Quantum Power Armor</label>
-		<description>An X-01 suit painted in the blue and white of Nuka-Cola Quantum, the way the company dressed its mascots for the drink's launch. It is the best armor in the wasteland wearing a soda ad.</description>
-		<graphicData>
-			<texPath>Things/Apparel/Power_Armors/X01_Nuka_Cola_Quantum/FCP_X01_Nuka_Cola_Quantum_Power_Armor_Hulk_south</texPath>
-			<graphicClass>Graphic_Single</graphicClass>
-		</graphicData>
-		<equippedStatOffsets>
-			<MoveSpeed>0.03</MoveSpeed>
-			<WorkSpeedGlobal>0.05</WorkSpeedGlobal>
-			<SocialImpact>0.15</SocialImpact>
-		</equippedStatOffsets>
-		<apparel>
-			<wornGraphicPath>Things/Apparel/Power_Armors/X01_Nuka_Cola_Quantum/FCP_X01_Nuka_Cola_Quantum_Power_Armor</wornGraphicPath>
-		</apparel>
-	</ThingDef>
-
 </Defs>
-
